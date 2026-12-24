@@ -1,13 +1,20 @@
 {
+  "enabledPlugins": {
+    "emil@emilkowalski": true,
+    "impeccable@impeccable": true
+  },
   "extraKnownMarketplaces": {
     "emilkowalski": {
       "source": {
         "source": "github",
         "repo": "emilkowalski/skills"
       }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
     }
-  },
-  "enabledPlugins": {
-    "emil@emilkowalski": true
   }
 }
