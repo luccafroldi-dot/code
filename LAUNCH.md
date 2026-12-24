@@ -7,7 +7,7 @@
 - [ ] Read `boarding.html`, `services.html` and `about.html` and correct anything untrue.
       The draft text was not written by the shop: vaccine rules, walks, photo updates,
       medication, suites, "100% supervised", group play, day care requirements
-- [ ] Original logo file and photos
+- [ ] OK from the shop to use the photos (copied from the current site) and any newer ones
 - [ ] Privacy policy and terms (the footer links go nowhere yet)
 - [ ] Wesley Chapel address, phone and opening date, when known
 

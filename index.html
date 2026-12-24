@@ -31,12 +31,7 @@
     <div class="header-inner">
 
       <a href="index.html" class="logo" aria-label="Pups N Cuts — Home">
-        <!-- REPLACE the logo-text block below with your actual logo:
-             <img src="images/logo.png" alt="Pups N Cuts Spa Grooming & Day Care Logo"> -->
-        <div class="logo-text">
-          <span class="ln">PUPS 'N' CUTS</span>
-          <span class="lt">Spa Grooming &amp; Day Care</span>
-        </div>
+        <img src="images/logo.png" width="840" height="201" alt="Pups 'N' Cuts Spa Grooming &amp; Day Care">
       </a>
 
       <nav class="main-nav" aria-label="Primary navigation">
@@ -112,53 +107,39 @@
 </div>
 
 <!-- ===================== HERO ===================== -->
-<section class="hero" aria-label="Hero">
-  <!-- REPLACE with your hero photo:
-       <img class="hero-bg-img" src="images/hero-bg.jpg" alt="" role="presentation" loading="eager"> -->
-  <div class="hero-overlay"></div>
-  <div class="hero-deco hero-deco-1">🐾</div>
-  <div class="hero-deco hero-deco-2">🐾</div>
-
-  <div class="container">
+<section class="hero" aria-label="Welcome">
+  <div class="container hero-grid">
     <div class="hero-content">
-      <div class="hero-badge">
-        <div class="hero-badge-dot"></div>
-        Riverview, FL · Wesley Chapel coming soon
-      </div>
-      <h1>Caring, Professional<br><em>Pet Groomers</em></h1>
-      <p class="hero-sub">Your pet deserves the best. We provide expert grooming, dental care, daycare, and boarding in a loving, stress-free environment.</p>
+      <h1>Caring, Professional <em>Pet Groomers</em></h1>
+      <p class="hero-sub">Grooming, dental care, day care and boarding for your fur baby in Riverview, Florida.</p>
+      <dl class="hero-facts">
+        <div>
+          <dt>Visit us</dt>
+          <dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=9417+US+Highway+301+S,+Riverview,+FL+33578&amp;destination_place_id=ChIJjYXo4gTRwogRywYWWEtsiiU" target="_blank" rel="noopener">9417 US Highway 301 S<br>Riverview, FL 33578</a></dd>
+        </div>
+        <div>
+          <dt>Hours</dt>
+          <dd>Monday to Saturday<br>8 AM – 6 PM</dd>
+        </div>
+      </dl>
       <div class="hero-actions">
-        <button class="btn btn-primary btn-lg book-now-btn">🐾 Book Now</button>
-        <a href="services.html" class="btn btn-outline btn-lg">View Services</a>
+        <button class="btn btn-primary btn-lg book-now-btn">Book Now</button>
+        <a href="tel:+18134153122" class="btn btn-outline-navy btn-lg">Call (813) 415-3122</a>
       </div>
     </div>
-  </div>
-
-  <!-- Stats bar -->
-  <div class="hero-stats">
-    <div class="container">
-      <div class="stats-inner">
-        <div class="stat-item">
-          <span class="stat-number">15+</span>
-          <span class="stat-label">Years of Experience</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">4.8★</span>
-          <span class="stat-label">Google Rating</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">200+</span>
-          <span class="stat-label">Google Reviews</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">6</span>
-          <span class="stat-label">Days a Week</span>
-        </div>
-        </div>
-      </div>
+    <div class="hero-photo">
+      <img src="images/hero.jpg" width="1100" height="1100" alt="Fluffy white dog with a pink bow, smiling after a groom" fetchpriority="high">
     </div>
   </div>
 </section>
+
+<div class="proof-strip">
+  <div class="container">
+    <p><strong>4.8 stars</strong> from 200+ Google reviews</p>
+    <p><strong>15+ years</strong> of experience</p>
+    <p><strong>Wesley Chapel</strong> shop coming soon</p>
+  </div>
+</div>
 
 <!-- ===================== SERVICES OVERVIEW ===================== -->
 <section class="services-overview">
@@ -172,10 +153,6 @@
     <div class="service-cards">
       <!-- Card 1: Grooming -->
       <div class="svc-card fade-up">
-        <div class="svc-img">
-          <!-- REPLACE with: <img src="images/services/grooming.jpg" alt="Dog being groomed"> -->
-          <div class="svc-img-ph" style="background:linear-gradient(135deg,#ddeafc,#b8cef5);">✂️</div>
-        </div>
         <div class="svc-body">
           <div class="svc-icon">✂️</div>
           <h3>Grooming</h3>
@@ -186,10 +163,6 @@
 
       <!-- Card 2: Teeth Cleaning -->
       <div class="svc-card fade-up d1">
-        <div class="svc-img">
-          <!-- REPLACE with: <img src="images/services/teeth.jpg" alt="Dog dental cleaning"> -->
-          <div class="svc-img-ph" style="background:linear-gradient(135deg,#fbe9ec,#f5c0c8);">🦷</div>
-        </div>
         <div class="svc-body">
           <div class="svc-icon">🦷</div>
           <h3>Anesthesia-Free Teeth Cleaning</h3>
@@ -200,10 +173,6 @@
 
       <!-- Card 3: Day Care -->
       <div class="svc-card fade-up d2">
-        <div class="svc-img">
-          <!-- REPLACE with: <img src="images/services/daycare.jpg" alt="Dogs playing at daycare"> -->
-          <div class="svc-img-ph" style="background:linear-gradient(135deg,#ddf4e4,#b8e6c8);">🐕</div>
-        </div>
         <div class="svc-body">
           <div class="svc-icon">🐕</div>
           <h3>Day Care</h3>
@@ -214,10 +183,6 @@
 
       <!-- Card 4: Boarding -->
       <div class="svc-card fade-up d3">
-        <div class="svc-img">
-          <!-- REPLACE with: <img src="images/services/boarding.jpg" alt="Dog boarding suite"> -->
-          <div class="svc-img-ph" style="background:linear-gradient(135deg,#fef9e7,#fde8a0);">🏡</div>
-        </div>
         <div class="svc-body">
           <div class="svc-icon">🏡</div>
           <h3>Boarding</h3>
@@ -239,13 +204,12 @@
     </div>
 
     <div class="gallery-grid">
-      <!-- REPLACE each div with: <img src="images/gallery-N.jpg" alt="Groomed dog"> -->
-      <div class="gallery-item"><div class="gallery-ph" style="background:linear-gradient(135deg,#e8f0fd,#c8d8f5);min-height:320px;">🐶</div></div>
-      <div class="gallery-item"><div class="gallery-ph" style="background:linear-gradient(135deg,#fbe9ec,#f5c0c8);">🐩</div></div>
-      <div class="gallery-item"><div class="gallery-ph" style="background:linear-gradient(135deg,#ddf4e4,#b8e6c8);">🐕</div></div>
-      <div class="gallery-item"><div class="gallery-ph" style="background:linear-gradient(135deg,#fef9e7,#fde8a0);">🐾</div></div>
-      <div class="gallery-item"><div class="gallery-ph" style="background:linear-gradient(135deg,#f0e8fd,#d8c0f5);">🦮</div></div>
-      <div class="gallery-item"><div class="gallery-ph" style="background:linear-gradient(135deg,#e8f8fd,#b8e6f5);min-height:200px;">🐕‍🦺</div></div>
+      <button type="button" class="gallery-item" aria-label="Enlarge photo"><img src="images/gallery/1.jpg" width="900" height="1080" alt="Tan dog with silky ears wearing a navy bow tie" loading="lazy"></button>
+      <button type="button" class="gallery-item" aria-label="Enlarge photo"><img src="images/gallery/2.jpg" width="900" height="1080" alt="Golden doodle puppy in a red and yellow bandana" loading="lazy"></button>
+      <button type="button" class="gallery-item" aria-label="Enlarge photo"><img src="images/gallery/3.jpg" width="900" height="1080" alt="Black, white and tan dog standing on the grooming table" loading="lazy"></button>
+      <button type="button" class="gallery-item" aria-label="Enlarge photo"><img src="images/gallery/4.jpg" width="900" height="1080" alt="Pomeranian in a red bow tie and plaid bandana" loading="lazy"></button>
+      <button type="button" class="gallery-item" aria-label="Enlarge photo"><img src="images/gallery/5.jpg" width="900" height="1080" alt="Red doodle with a fresh teddy bear cut" loading="lazy"></button>
+      <button type="button" class="gallery-item" aria-label="Enlarge photo"><img src="images/gallery/6.jpg" width="900" height="1080" alt="Grey and white Shih Tzu wearing a dark bandana" loading="lazy"></button>
     </div>
 
     <div style="text-align:center;margin-top:36px;">
@@ -259,7 +223,7 @@
 <!-- Gallery lightbox -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">&times;</button>
-  <img id="lightboxImg" src="" alt="">
+  <img id="lightboxImg" alt="">
 </div>
 
 <!-- ===================== REVIEWS ===================== -->
@@ -281,7 +245,7 @@
           </div>
           <p class="review-quote">“The best groomer in town! We drive over 45 min to come here they always do an exceptional job with our Pom. They care for your pet as if they were theirs! Highly recommend!”</p>
           <div class="review-footer">
-            <div class="review-avatar" style="background:#2558A3;" aria-hidden="true">WB</div>
+            <div class="review-avatar" style="background:#1767AB;" aria-hidden="true">WB</div>
             <strong class="review-name">William B.</strong>
             <span class="review-source-label">Google</span>
           </div>
@@ -305,7 +269,7 @@
           </div>
           <p class="review-quote">“I have been taking my Great Pyrenees there for 2 years. She has a double coat and they always do a wonderful job. They call if they have to cut always letting me know what they want to do before they do it.”</p>
           <div class="review-footer">
-            <div class="review-avatar" style="background:#1E4880;" aria-hidden="true">KH</div>
+            <div class="review-avatar" style="background:#0A5590;" aria-hidden="true">KH</div>
             <strong class="review-name">Kris H.</strong>
             <span class="review-source-label">Google</span>
           </div>
@@ -317,7 +281,7 @@
           </div>
           <p class="review-quote">“I love them here! They do such an amazing job with my Ziggy! Everyone is always so sweet and welcoming and they do fantastic with his cuts!”</p>
           <div class="review-footer">
-            <div class="review-avatar" style="background:#2558A3;" aria-hidden="true">AW</div>
+            <div class="review-avatar" style="background:#1767AB;" aria-hidden="true">AW</div>
             <strong class="review-name">Aaliyah W.</strong>
             <span class="review-source-label">Google</span>
           </div>
@@ -341,7 +305,7 @@
           </div>
           <p class="review-quote">“Everyone here is so nice and my pup gets excited to see them when we walk in. They do a fantastic job and their prices are great.”</p>
           <div class="review-footer">
-            <div class="review-avatar" style="background:#1E4880;" aria-hidden="true">CH</div>
+            <div class="review-avatar" style="background:#0A5590;" aria-hidden="true">CH</div>
             <strong class="review-name">Candice H.</strong>
             <span class="review-source-label">Google</span>
           </div>
@@ -353,7 +317,7 @@
           </div>
           <p class="review-quote">“Best place to take your dogs! Great customer service and the pups are well taken care of!”</p>
           <div class="review-footer">
-            <div class="review-avatar" style="background:#2558A3;" aria-hidden="true">EJ</div>
+            <div class="review-avatar" style="background:#1767AB;" aria-hidden="true">EJ</div>
             <strong class="review-name">Elisa J.</strong>
             <span class="review-source-label">Google</span>
           </div>
@@ -406,11 +370,7 @@
 
       <!-- Brand -->
       <div class="ft-brand">
-        <div class="logo-text">
-          <!-- REPLACE with: <img src="images/logo.png" alt="Pups N Cuts" style="height:50px;"> -->
-          <span class="ln">PUPS 'N' CUTS</span>
-          <span class="lt">Spa Grooming &amp; Day Care</span>
-        </div>
+        <div class="ft-logo"><img src="images/logo.png" width="840" height="201" alt="Pups 'N' Cuts Spa Grooming &amp; Day Care"></div>
         <p class="ft-brand-desc">Caring, professional pet groomers in Riverview, FL, with more than 15 years of experience caring for pets.</p>
         <div class="ft-social">
           <a href="https://www.facebook.com/pupsncuts1/" target="_blank" rel="noopener" class="soc-btn" aria-label="Facebook">f</a>
