@@ -242,17 +242,29 @@ document.querySelectorAll('.faq-q').forEach(btn => {
   const success = document.getElementById('formSuccess');
   if (!form) return;
 
-  form.addEventListener('submit', function (e) {
+  const error = document.getElementById('formError');
+  const button = form.querySelector('[type="submit"]');
+
+  function showError(message) {
+    error.textContent = message;
+    error.hidden = false;
+  }
+
+  form.addEventListener('submit', async function (e) {
     e.preventDefault();
-    // TODO: wire up to Formspree / Netlify Forms / EmailJS in production
-    // const data = Object.fromEntries(new FormData(this));
-    form.style.display = 'none';
-    if (success) success.style.display = 'block';
-    setTimeout(() => {
-      form.reset();
-      form.style.display = '';
-      if (success) success.style.display = 'none';
-    }, 6000);
+    error.hidden = true;
+    button.disabled = true;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+      const result = await res.json();
+      if (!res.ok || !result.ok) throw new Error('not sent');
+      form.style.display = 'none';
+      if (success) success.style.display = 'block';
+    } catch (err) {
+      showError('Sorry, your message did not send. Please call us at (813) 415-3122.');
+    } finally {
+      button.disabled = false;
+    }
   });
 })();
 
@@ -267,3 +279,22 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   });
 });
+
+// ========================
+// BOOKING LINKS (set in site-config.js)
+// ========================
+(function initBookingLinks() {
+  const links = (window.SITE_CONFIG && window.SITE_CONFIG.booking) || {};
+  document.querySelectorAll('[data-book]').forEach(a => {
+    const url = links[a.dataset.book];
+    if (url) {
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    } else {
+      const note = a.querySelector('.bo-text span');
+      if (note) note.textContent = 'Call (813) 415-3122';
+      else a.textContent = 'Call to Book';
+    }
+  });
+})();
